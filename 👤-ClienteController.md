@@ -1,5 +1,3 @@
-# 👤 ClienteController
-
 📄 **PT-BR | EN-US**
 
 ---
