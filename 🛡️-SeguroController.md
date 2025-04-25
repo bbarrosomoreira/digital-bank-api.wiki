@@ -53,7 +53,7 @@ This controller manages the hiring and control of insurance plans by clients. Tw
 **Requisição (CLIENTE):**
 
 ```http
-POST /seguros/contratar
+POST /seguros
 Authorization: Bearer {token}
 Content-Type: application/json
 
