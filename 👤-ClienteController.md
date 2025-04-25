@@ -31,15 +31,14 @@ This controller handles operations related to the digital bank’s clients. The 
 
 ## 🔐 Regras de Acesso
 
-- Apenas o **cliente logado** pode cadastrar e acessar suas próprias informações.
+- O **cliente logado** pode cadastrar e acessar somente suas próprias informações.
 - Apenas **administradores (ADMIN)** podem acessar a lista completa de clientes e alterar dados de outros usuários.
 
 ---
 
 ## 💡 Observações
 
-- Evita-se que o admin use os mesmos endpoints de cliente para não vincular informações ao seu próprio login.
-- Os dados do cliente são sempre vinculados ao `id` do usuário autenticado.
+- Evita-se que o admin use os mesmos endpoints de cadastro de cliente para não vincular informações ao seu próprio login.
 
 ---
 
