@@ -55,7 +55,7 @@ This controller manages clients' bank accounts, including creation, retrieval, a
 **Requisição:**
 
 ```http
-POST /contas/abrir-conta
+POST /contas
 Authorization: Bearer {token}
 Content-Type: application/json
 
