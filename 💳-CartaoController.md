@@ -56,7 +56,7 @@ This controller handles the issuing and management of debit and credit cards for
 **Requisição:**
 
 ```http
-POST /cartoes/solicitar
+POST /cartoes
 Authorization: Bearer {token}
 Content-Type: application/json
 
